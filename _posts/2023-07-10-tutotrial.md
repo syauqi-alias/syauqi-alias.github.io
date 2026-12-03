@@ -15,7 +15,7 @@ layout: post
 This is a quick guide on how to flash the Atmega32A using Arduino Uno.
 
 Prerequisite:
-- Arduino UNO (the programmer)
+- Arduino UNO (programmer)
 - wires/jumpers to link Arduino Uno and Atmega32A
 - Atmega32A complete with its minimal circuit design (the target)
 - GCC compiler and avrdude installed (this is optional, for keyboard-building purposes)
